@@ -4,7 +4,7 @@ Program berbasis konsol (*Command Line Interface*) yang ditulis dalam bahasa pem
 
 ## Tautan Proyek
 
-* **Link Proyek:** https://drive.google.com/file/d/1Y7isB9de0NYucrZonEHjvYThHhqpVToP/view?usp=sharing
+* **Link Proyek:**https://drive.google.com/file/d/1QFxnWARlv7X607jPgEwiJFCeqILC5RT3/view?usp=drive_link
 
 ## Fitur Utama
 
