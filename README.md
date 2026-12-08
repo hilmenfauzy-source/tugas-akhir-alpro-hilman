@@ -4,8 +4,7 @@ Program berbasis konsol (*Command Line Interface*) yang ditulis dalam bahasa pem
 
 ## Tautan Proyek
 
-* **Link Proyek:**https://drive.google.com/file/d/1QFxnWARlv7X607jPgEwiJFCeqILC5RT3/view?usp=drive_link
-
+* **Link Proyek:**https://drive.google.com/file/d/1QFxnWARlv7X607jPgEwiJFCeqILC5RT3/view?usp=sharing
 ## Fitur Utama
 
 1. **Tambah Data Absensi (`1. Tambah`)**
